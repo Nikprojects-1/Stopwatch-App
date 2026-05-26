@@ -1,0 +1,146 @@
+/* ============================================
+   Theme Variants
+   ============================================ */
+
+/* Dark (default) — defined in style.css :root */
+
+/* Light Theme */
+[data-theme="light"] {
+  --bg-primary: #F1F5F9;
+  --bg-secondary: #E2E8F0;
+  --bg-glass: rgba(255, 255, 255, 0.75);
+  --bg-glass-border: rgba(15, 23, 42, 0.08);
+  --color-text: #0F172A;
+  --color-text-muted: #64748B;
+  --color-primary: #7C3AED;
+  --color-primary-glow: rgba(124, 58, 237, 0.25);
+  --color-accent: #0891B2;
+  --color-accent-glow: rgba(8, 145, 178, 0.25);
+  --particle-color: rgba(124, 58, 237, 0.2);
+  --shadow-card: 0 8px 32px rgba(15, 23, 42, 0.08);
+}
+
+[data-theme="light"] .header {
+  background: rgba(241, 245, 249, 0.9);
+}
+
+[data-theme="light"] body::before {
+  opacity: 0.5;
+}
+
+[data-theme="light"] .lap-card,
+[data-theme="light"] .session-card {
+  background: rgba(15, 23, 42, 0.03);
+}
+
+/* Neon Theme */
+[data-theme="neon"] {
+  --bg-primary: #050505;
+  --bg-secondary: #0a0a0a;
+  --bg-glass: rgba(0, 255, 136, 0.05);
+  --bg-glass-border: rgba(0, 255, 136, 0.2);
+  --color-primary: #00ff88;
+  --color-primary-glow: rgba(0, 255, 136, 0.5);
+  --color-accent: #00ffff;
+  --color-accent-glow: rgba(0, 255, 255, 0.4);
+  --color-success: #00ff88;
+  --color-warning: #ffff00;
+  --color-text: #e0ffe0;
+  --color-text-muted: #66cc88;
+  --particle-color: rgba(0, 255, 136, 0.4);
+}
+
+[data-theme="neon"] .header {
+  background: rgba(5, 5, 5, 0.95);
+  border-bottom-color: rgba(0, 255, 136, 0.2);
+}
+
+[data-theme="neon"] .timer-display {
+  text-shadow: 0 0 20px var(--color-primary-glow), 0 0 40px var(--color-accent-glow);
+}
+
+[data-theme="neon"] .btn--primary {
+  background: linear-gradient(135deg, #00ff88, #00cc6a);
+  color: #050505;
+}
+
+/* Cyberpunk Theme */
+[data-theme="cyberpunk"] {
+  --bg-primary: #0d0221;
+  --bg-secondary: #1a0a3e;
+  --bg-glass: rgba(255, 0, 255, 0.06);
+  --bg-glass-border: rgba(255, 0, 255, 0.25);
+  --color-primary: #ff00ff;
+  --color-primary-glow: rgba(255, 0, 255, 0.5);
+  --color-accent: #00ffff;
+  --color-accent-glow: rgba(0, 255, 255, 0.4);
+  --color-success: #00ff9f;
+  --color-warning: #ff6b00;
+  --color-text: #fce7ff;
+  --color-text-muted: #c084fc;
+  --particle-color: rgba(255, 0, 255, 0.35);
+}
+
+[data-theme="cyberpunk"] .header {
+  background: rgba(13, 2, 33, 0.95);
+}
+
+[data-theme="cyberpunk"] body::before {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(255, 0, 255, 0.15), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 100%, rgba(0, 255, 255, 0.1), transparent);
+}
+
+[data-theme="cyberpunk"] .btn--primary {
+  background: linear-gradient(135deg, #ff00ff, #cc00cc);
+}
+
+/* Sports Theme */
+[data-theme="sports"] {
+  --bg-primary: #0c1929;
+  --bg-secondary: #132f4c;
+  --bg-glass: rgba(19, 47, 76, 0.7);
+  --bg-glass-border: rgba(239, 68, 68, 0.15);
+  --color-primary: #ef4444;
+  --color-primary-glow: rgba(239, 68, 68, 0.45);
+  --color-accent: #fbbf24;
+  --color-accent-glow: rgba(251, 191, 36, 0.35);
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-text: #f8fafc;
+  --color-text-muted: #94a3b8;
+  --particle-color: rgba(239, 68, 68, 0.3);
+}
+
+[data-theme="sports"] .header {
+  background: rgba(12, 25, 41, 0.95);
+  border-bottom: 2px solid var(--color-primary);
+}
+
+[data-theme="sports"] .timer-display {
+  color: var(--color-accent);
+  text-shadow: 0 0 30px var(--color-accent-glow);
+}
+
+[data-theme="sports"] .btn--primary {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+[data-theme="sports"] .progress-ring__fill {
+  stroke: var(--color-accent);
+}
+
+/* Theme transition */
+body,
+.glass-card,
+.header,
+.btn,
+.timer-display,
+.lap-card,
+.session-card {
+  transition:
+    background var(--transition-slow),
+    color var(--transition-slow),
+    border-color var(--transition-slow),
+    box-shadow var(--transition-slow);
+}
